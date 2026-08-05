@@ -93,8 +93,7 @@ musicDownloader/
 ## **備註**
 - 維護者: 294Ryan - [Github](https://github.com/294Ryan)
 - 使用條款: `MIT license`
-- [!] 本專案供教育研究使用，使用時請尊重所有版權與權利擁有者。
-任何因不當使用造成的後果請自負。
+- <!> 敬請在本專案所用條款之允許範圍內進行使用。且任何因操作疏失或不當使用造成的後果請自負。
 
 
 ---
@@ -203,5 +202,4 @@ musicDownloader/
 ## **Notes**
 - Maintainer: 294Ryan - [GitHub](https://github.com/294Ryan)
 - License: `MIT License`
-- [!] This project is intended for educational and research purposes only. Please respect all copyrights and rights holders when using this software.
-Any consequences caused by improper use are the user's own responsibility.
+- <!> Please use this product only within the scope permitted by the terms and conditions of this project. You are solely responsible for any consequences arising from operational errors or improper use.
